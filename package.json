@@ -74,7 +74,7 @@
     "tailwindcss-animate": "^1.0.7",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.2",
-    "vite": "^8.0.10"
+    "vite": "^8.0.16"
   },
   "description": "Don't Reneg On Me — Say Less, Play More.",
   "homepage": "https://spades-royale.vercel.app"
